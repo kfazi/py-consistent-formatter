@@ -15,7 +15,7 @@ authors = [
 dependencies = [
     "yapf~=0.40",
     "isort~=9.0",
-    "docformatter~=1.7.8",
+    "docformatter~=1.8.0",
     "tokenize_rt~=6.0",
 ]
 dynamic = ["version"]
